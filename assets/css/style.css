@@ -159,6 +159,9 @@ code {
   top: 100%;
   left: 0;
   min-width: 260px;
+  max-height: min(70vh, 480px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -506,6 +509,8 @@ footer a:hover {
     padding-left: 16px;
     border-top: 1px solid var(--border);
     margin-top: 0;
+    max-height: 60vh;
+    overflow-y: auto;
   }
 
   .nav-dropdown.open .nav-dropdown-menu {
